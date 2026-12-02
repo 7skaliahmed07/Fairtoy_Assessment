@@ -1,0 +1,33 @@
+{
+  "address": "351 Cavite Economic Zone, Cavite, Philippines",
+  "polygon": {
+    "type": "Polygon",
+    "coordinates": [
+      [
+        [
+          120.88,
+          14.28
+        ],
+        [
+          120.89,
+          14.28
+        ],
+        [
+          120.89,
+          14.29
+        ],
+        [
+          120.88,
+          14.29
+        ],
+        [
+          120.88,
+          14.28
+        ]
+      ]
+    ]
+  },
+  "prevalence_per_1000": 14.6,
+  "last_refreshed": "2026-11-02",
+  "source": "synthetic_mock_data"
+}

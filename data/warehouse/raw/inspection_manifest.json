@@ -1,0 +1,13 @@
+{
+  "files": {
+    "b686e4b989fa2e981cb29e2a1f6bf7c4e8b9b6964c1cf91fa6b2d8f8a5916786": {
+      "filename": "20261031T002422148809Z_inspection_sample_synthetic.csv",
+      "status": "previously_ingested"
+    },
+    "31859dbbbd3e3e9202ef4b8ea15678ee5a53e0b157b7ca0f9a45e4282f41818c": {
+      "filename": "inspection_new.csv",
+      "saved_filename": "31859dbbbd3e3e9202ef4b8ea15678ee5a53e0b157b7ca0f9a45e4282f41818c_inspection_new.csv",
+      "status": "ingested"
+    }
+  }
+}

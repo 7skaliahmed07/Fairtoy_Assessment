@@ -1,0 +1,33 @@
+{
+  "address": "304 Industrial Estate Rd, Rayong, Thailand",
+  "polygon": {
+    "type": "Polygon",
+    "coordinates": [
+      [
+        [
+          101.28,
+          12.68
+        ],
+        [
+          101.29,
+          12.68
+        ],
+        [
+          101.29,
+          12.69
+        ],
+        [
+          101.28,
+          12.69
+        ],
+        [
+          101.28,
+          12.68
+        ]
+      ]
+    ]
+  },
+  "prevalence_per_1000": 8.7,
+  "last_refreshed": "2026-01-15",
+  "source": "synthetic_mock_data"
+}

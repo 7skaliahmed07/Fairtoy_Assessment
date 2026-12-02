@@ -1,0 +1,33 @@
+{
+  "address": "224 Industrial Park Rd, Bien Hoa, Vietnam",
+  "polygon": {
+    "type": "Polygon",
+    "coordinates": [
+      [
+        [
+          106.82,
+          10.95
+        ],
+        [
+          106.83,
+          10.95
+        ],
+        [
+          106.83,
+          10.96
+        ],
+        [
+          106.82,
+          10.96
+        ],
+        [
+          106.82,
+          10.95
+        ]
+      ]
+    ]
+  },
+  "prevalence_per_1000": 12.4,
+  "last_refreshed": "2026-01-15",
+  "source": "synthetic_mock_data"
+}

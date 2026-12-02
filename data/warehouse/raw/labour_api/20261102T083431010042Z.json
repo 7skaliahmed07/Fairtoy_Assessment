@@ -1,0 +1,33 @@
+{
+  "address": "273 Jalan Perindustrian, Bekasi, Indonesia",
+  "polygon": {
+    "type": "Polygon",
+    "coordinates": [
+      [
+        [
+          107.0,
+          -6.25
+        ],
+        [
+          107.01,
+          -6.25
+        ],
+        [
+          107.01,
+          -6.24
+        ],
+        [
+          107.0,
+          -6.24
+        ],
+        [
+          107.0,
+          -6.25
+        ]
+      ]
+    ]
+  },
+  "prevalence_per_1000": 9.3,
+  "last_refreshed": "2026-11-02",
+  "source": "synthetic_mock_data"
+}

@@ -1,0 +1,12 @@
+__pycache__/
+*.pyc
+.venv/
+backend/var/
+.pytest_cache/
+node_modules/
+web/dist/
+.DS_Store
+.claude/
+# Generated analytical warehouse files
+data/warehouse/analytics.db
+data/warehouse/processed/
